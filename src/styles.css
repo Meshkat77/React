@@ -1,0 +1,55 @@
+:root {
+  --primary: #4f46e5;
+  --bg: #f3f4f6;
+  --text: #111;
+  --radius: 10px;
+  --space: 10px;
+}
+
+body {
+  background: var(--bg);
+  font-family: Arial;
+}
+
+.header {
+  background: var(--primary);
+  color: white;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  padding: var(--space);
+  margin: 10px;
+  border-radius: var(--radius);
+}
+
+.avatar {
+  width: 80px;
+  border-radius: 50%;
+}
+
+.tag {
+  padding: 5px 10px;
+  margin: 3px;
+  border-radius: 20px;
+  color: white;
+}
+
+.badge {
+  background: #ddd;
+  padding: 5px 10px;
+  margin: 5px 0;
+  border-radius: 6px;
+}
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.summary {
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+}
